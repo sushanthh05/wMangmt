@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pydantic
+streamlit
+sqlalchemy
+scikit-learn
+ortools
+python-multipart
+pandas
+numpy
+opencv-python-headless
+requests
+folium
+streamlit-folium
